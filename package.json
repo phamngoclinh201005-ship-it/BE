@@ -1,0 +1,32 @@
+{
+  "name": "be",
+  "version": "1.0.0",
+  "description": "",
+  "keywords": [
+    "be",
+    "dev",
+    "nodejs"
+  ],
+  "homepage": "https://github.com/phamngoclinh201005-ship-it/BE#readme",
+  "bugs": {
+    "url": "https://github.com/phamngoclinh201005-ship-it/BE/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/phamngoclinh201005-ship-it/BE.git"
+  },
+  "license": "ISC",
+  "author": "linh",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "start": "nodemon --inspect index.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "express": "^5.2.1"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.14"
+  }
+}
